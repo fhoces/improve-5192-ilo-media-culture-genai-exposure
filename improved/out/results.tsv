@@ -1,0 +1,20 @@
+label	isco08	file_title	n_tasks	our_mean	read_mean	gap_mean	tol_mean	our_sd	read_sd	gap_sd	tol_sd	our_sd_population	title_ok	matched	how	cluster	class_wp96	posted_class
+Actors	2655	Actors	7	0.3071	0.31	-0.0029	0.0124	0.3445	0.34	0.0045	0.0136	0.319	True	True	label		Augmentation Potential	Augmentation Potential
+Musicians, Singers and Composers	2652	Musicians, Singers and Composers	8	0.375	0.38	-0.005	0.0152	0.2964	0.3	-0.0036	0.012	0.2773	True	True	label	A	Augmentation Potential	Augmentation Potential
+Library Clerks	4411	Library Clerks	6	0.4	0.4	-0.0	0.016	0.2966	0.3	-0.0034	0.012	0.2708	True	True	label	A	Augmentation Potential	The Big Uknown
+Gallery, Museum and Library Technicians	3433	Gallery, Museum and Library Technicians	9	0.4444	0.44	0.0044	0.0176	0.3046	0.3	0.0046	0.012	0.2872	True	True	label	A	other	The Big Uknown
+Photographers	3431	Photographers	8	0.35	0.35	0.0	0.014	0.2449	0.24	0.0049	0.0096	0.2291	True	True	label		Augmentation Potential	Augmentation Potential
+Film, Stage and Related Directors and Producers	2654	Film, Stage and Related Directors and Producers	7	0.2643	0.26	0.0043	0.0104	0.2174	0.22	-0.0026	0.0088	0.2013	True	True	label		other	Not affected
+Translators, Interpreters and Other Linguists	2643	Translators, Interpreters and Other Linguists	6	0.5917	0.59	0.0017	0.0236	0.22	0.22	0.0	0.0088	0.2009	True	True	label		other	The Big Uknown
+Creative and Performing Artists Not Elsewhere Classified	2659	Creative and Performing Artists Not Elsewhere Classified	4	0.2	0.2	0.0	0.008	0.2	0.2	0.0	0.008	0.1732	True	True	label		other	Not affected
+Broadcasting and Audio-visual Technicians	3521	Broadcasting and Audio-visual Technicians	7	0.3643	0.36	0.0043	0.0144	0.1887	0.19	-0.0013	0.0076	0.1747	True	True	label	B	Augmentation Potential	Augmentation Potential
+Journalists	2642	Journalists	10	0.555	0.55	0.005	0.022	0.1921	0.19	0.0021	0.0076	0.1823	True	True	label		other	The Big Uknown
+Telecommunications Engineering Technicians	3522	Telecommunications Engineering Technicians	5	0.35	0.35	0.0	0.014	0.1732	0.17	0.0032	0.0068	0.1549	True	True	label	B	Augmentation Potential	Augmentation Potential
+Graphic and Multimedia Designers	2166	Graphic and Multimedia Designers	10	0.42	0.42	0.0	0.0168	0.1735	0.17	0.0035	0.0068	0.1646	True	True	label		other	The Big Uknown
+Advertising and Marketing Professionals	2431	Advertising and Marketing Professionals	9	0.5056	0.51	-0.0044	0.0204	0.1509	0.15	0.0009	0.006	0.1423	True	True	label		other	The Big Uknown
+Announcers on Radio, Television and Other Media	2656	Announcers on Radio, Television and Other Media	5	0.55	0.55	0.0	0.022	0.1414	0.14	0.0014	0.006	0.1265	True	True	label		other	The Big Uknown
+Public Relations Professionals	2432	Public Relations Professionals	8	0.3812	0.38	0.0012	0.0152	0.0961	0.1	-0.0039	0.006	0.0899	True	True	label		other	Not affected
+Visual Artists	2651	Visual Artists	8	0.2375	0.24	-0.0025	0.0096	0.0916	0.09	0.0016	0.006	0.0857	True	True	label		other	Not affected
+Dancers and Choreographers	2653	Dancers and Choreographers	6	0.15	0.15	0.0	0.006	0.0837	0.08	0.0037	0.006	0.0764	True	True	label		other	Not affected
+Authors and Related Writers	2641	Authors and Related Writers	6	0.6833	0.68	0.0033	0.0272	0.0753	0.08	-0.0047	0.006	0.0687	True	True	label		Automation Potential	Automation Potential
+Web and Multimedia Developers	2513	Web and Multimedia Developers	5	0.32	0.32	0.0	0.0128	0.0447	0.04	0.0047	0.006	0.04	True	True	label		other	Not affected

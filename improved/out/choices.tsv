@@ -1,0 +1,13 @@
+choice	option taken	alternative	where in the paper
+target	Figure 3, 19 green points (mean, SD)	-	brief p.7, Figure 3; method p.4 and p.6
+data	posted task scores, column score_2023	score_2025 (WP140 refined index): planted error	brief p.4 cites WP96 (2023); figure note p.6 says GPT-4
+file	Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, Sheet1, commit ce5fc25c	-	not in the paper; project lead's ruling of 24 Dec 2026
+occupation map	ISCO-08 codes of Table 1	-	brief p.3, Table 1
+code 3435	not in Figure 3, left out	-	Table 1 lists 20 codes, Figure 3 shows 19 dots; the posted file has no 3435
+blank task scores	dropped (2 tasks, neither in the 19)	-	not stated
+mean	unweighted mean over the occupation's tasks	-	brief p.6
+SD	sample SD (n-1)	population SD: 4 of 19 points match	brief p.6 says SD; form not stated
+reading	two-decimal values, resolution 0.006	-	plotted values lie on a 0.01 grid
+match rule	|ours-read| <= max(4% of read, 0.006), both coordinates	-	project lead's ruling of 29 Dec 2026 (band alone for figure values)
+required	19 of 19	-	frozen before the run
+classes (side check)	WP96 rules 1.1 and 1.2 on unrounded values	on two-decimal values (found after the run)	WP96 p.27

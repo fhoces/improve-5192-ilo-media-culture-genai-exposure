@@ -1,0 +1,72 @@
+FROZEN NOTE, study 5192, "Generative AI and the media and culture industry" (Berg, Gmyrek, Licata and others, ILO Research Brief, 2025)
+Written before any mean or SD was computed from the posted file. Clock (from date): Tue Dec 29 14:31:08 PST 2026
+
+1. MAIN OUTPUT AND TARGET
+Figure 3 (page 7 of the brief): occupation mean of task-level GenAI exposure scores (x axis) against the SD of the task scores within the
+occupation (y axis), for 19 media and culture occupations (green dots) among all ISCO-08 occupations. No value is printed in the text.
+Method (page 4 and page 6 of the brief): ILO Working Paper 96 (2023); task scores 0 to 1 over the ISCO-08 task lists; the occupation score
+is the mean of its task scores; SD of the task scores within the occupation.
+Table 1 (page 3) lists 20 codes; the figure has 19 green dots. No dot is labelled "Other artistic and cultural associate professionals" (3435).
+It is left out of the target; whether the posted file holds it is reported.
+
+2. MY READING OF FIGURE 3 (file test/figure3_reading.tsv, the 19 points)
+Image: the embedded JPEG of page 7 (1359 x 1057 px), extracted unchanged with PyMuPDF. Axes calibrated by a straight-line fit on the white
+gridlines: x 0.2/0.4/0.6/0.8 at px 340/673/1006/1339; y 0.3/0.2/0.1/0.0/-0.1 at px 240/417/593.5/770.5/947. One pixel is 0.0006 (x) and
+0.00057 (y). Dot centres are the centroids of the pure-green blobs (15 to 16 px wide). The legend dot (0.65, -0.10) is excluded.
+Every one of the 19 centres lies within 0.0004 of a multiple of 0.01, and the grey background dots also lie on a 0.01 grid: the authors
+plotted values rounded to two decimals. So my reading is the two-decimal value, and the true value lies within +-0.005 of it.
+READING RESOLUTION: 0.006 on each axis (0.005 from the two-decimal rounding of the plotted values, plus one pixel).
+Labels were placed by a repel algorithm. Assignment by label position; two clusters are uncertain and are named in advance:
+  cluster A (SD 0.30): Musicians 0.38, Library Clerks 0.40, Gallery/Museum/Library Technicians 0.44 (labels overlap the three dots);
+  cluster B: Broadcasting 0.36/0.19 and Telecommunications technicians 0.35/0.17.
+  Graphic designers = 0.42/0.17 (a leader line joins label and dot). Journalists 0.55/0.19 (label above), Announcers 0.55/0.14 (label below).
+
+3. MATCH RULE
+Values read off a figure are judged by the 4 percent band alone, no rounding test (ruling of the project lead, 29 December 2026). Since the
+reading has its own error, a coordinate matches when |ours - read| <= max(0.04 * |read|, 0.006). A point matches when both its mean and its
+SD match. Primary assignment of labels as in section 2. Named in advance for clusters A and B only: if a point of the cluster misses under the
+label assignment, the cluster is judged as a set (each occupation of the cluster matches a distinct dot of the cluster); a match obtained
+this way is reported as "matched as a set, label placement".
+
+4. HOW MANY MUST MATCH
+All 19 of 19. Reason: every dot is an occupation the brief discusses by name; the tolerance is already larger than the rounding of the plotted
+values and the pixel error, so a miss is a real difference, not reading noise. Fewer than 19: the study misses (level 5 under the census project's scale), and
+each missing point is reported.
+
+5. INPUTS AND CHOICES
+File: Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx of github.com/pgmyrek/2025_GenAI_scores_ISCO08 at commit ce5fc25c2a0db2757c5bfa797c4cfc8b408431ea
+(2,598,951 bytes by the server), first sheet (one row per task, per the repository's data dictionary). CC BY 4.0.
+Ruling of the project lead, 24 December 2026: this file counts as data of this study (processed data of the authors).
+Score column: score_2023 (task score from the 2023 index, WP96). NOT score_2025 / predicted_score_*.
+Occupation key: ISCO_08 (four digits). Map from the brief's labels to ISCO-08 codes: Table 1 of the brief (page 3), in test/figure3_reading.tsv.
+Check of the map: the file's Title for each code must carry the label's head words.
+Tasks with a blank score_2023: dropped; their count is reported. No other filter, no weights (the figure is an unweighted task mean).
+Mean: arithmetic mean of score_2023 over the occupation's tasks.
+SD form, PRIMARY: sample SD (n-1), because the figure is a ggplot2 chart (grey panel, loess band) and R's sd() is the sample form.
+SD form, NAMED VARIANT: population SD (n). Reported beside the primary; it could change the level only under the census project's rule for a form found after a miss.
+Intermediate free target: the posted columns mean_score_2023 and SD_2023 (the authors' own occupation values). Our mean and SD over all 427
+occupations are compared with them (agree to 1e-9); this also tells which SD form the authors used.
+Side check, classes by WP96 rules (WP96 p.27, equations 1.1 and 1.2): augmentation if 0.4 > mean and mean + SD > 0.5; automation if
+mean > 0.6 and mean - SD > 0.5; computed from unrounded mean and primary SD, compared with the posted potential23 column for those two classes
+over all occupations, and listed for the 19. WP96 gives no formula for "the big unknown" or "not affected"; they are not tested.
+
+6. TESTS THAT MUST FAIL (planted errors)
+(a) score_2025 in place of score_2023; (b) a wrong ISCO code for one occupation (Journalists 2642 -> 2643); (c) population SD in place of
+sample SD, if it moves any point beyond the band; each must fail the 19-of-19 test or the intermediate check against the posted columns.
+
+7. WHAT I HAD SEEN BEFORE FREEZING
+The brief's text and Figure 3; WP96 text (rules); the repository's README and data dictionary (column names, 427 occupations, 3,265 tasks).
+I have not opened the xlsx and have seen no mean or SD of any occupation from it. I did not read the census project's notes or score for this study.
+
+ADDED AFTER THE FIRST RUN (Tue Dec 29 14:32:29 PST 2026). Nothing above is changed.
+- The first run gave 19 of 19 points matched under the frozen rule (sample SD, score_2023, labels as read; no set matching needed).
+- The intermediate check against the posted columns used a tolerance of 1e-9 and failed: the posted mean_score_2023 and SD_2023 are
+  two-decimal values (all 427 are multiples of 0.01). Restated after the run: ours must lie within 0.005 of the posted two-decimal value.
+  This restatement was made after seeing the result and is marked so in out/checks.txt. It does not touch the main test.
+- Side check (frozen form: rules on unrounded values) disagrees with the posted potential23 for 6 occupations, all augmentation, one of
+  them Library Clerks (4411). Diagnostic, found after the run: the same rules applied to the posted two-decimal mean and SD reproduce
+  potential23 for all 427. The side check does not bear on the level.
+- Two tasks have a blank score_2023 (5246 and 7122), neither among the 19. The posted file has no code 3435.
+
+ADDED AT THE SECOND CHECK (Tue Dec 29 14:43:10 PST 2026). Nothing above is changed.
+- The checker added a check that the file has the 3,265 task rows and 427 occupations stated in the authors' data dictionary (test/input_counts.tsv), in place of a row check that always passed, and two planted errors (last task of journalists dropped; code 2653 for musicians). The main result did not move.

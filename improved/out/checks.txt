@@ -1,0 +1,36 @@
+input rows: task rows and occupations equal the counts in the authors' data dictionary (added at the second check)	passed	3265 task rows (stated 3265), 427 occupations (stated 427); 2 tasks with blank score_2023 dropped
+posted occupation mean is constant within occupation	passed	0 occupations with more than one value
+posted mean_score_2023 and SD_2023 are two-decimal values	info	yes
+frozen form (tolerance 1e-9): our mean and SD = posted, all occupations	info	299 means and 406 SDs differ (posted values are rounded)
+our mean within 0.005 of posted two-decimal mean_score_2023, all occupations (restated after the run)	passed	max gap 0.0050 over 427 occupations; 0 outside
+our SD (ddof=1) within 0.005 of posted two-decimal SD_2023, all occupations (restated after the run)	passed	max gap 0.0050; 0 outside
+diagnostic: posted SD_2023 against sample SD	info	max gap 0.0050
+diagnostic: posted SD_2023 against population SD	info	max gap 0.0438
+side check (frozen form, unrounded values): WP96 rule for Augmentation Potential = posted potential23	side miss	ours 69, posted 63, disagree 6: 1411, 1431, 3132, 3134, 4411, 7543
+diagnostic found after the run: rule on two-decimal values for Augmentation Potential	info	disagree 0
+side check (frozen form, unrounded values): WP96 rule for Automation Potential = posted potential23	agrees	ours 20, posted 20, disagree 0: 
+diagnostic found after the run: rule on two-decimal values for Automation Potential	info	disagree 0
+every label's ISCO code has the label's head word in the file's title	passed	19 of 19
+Figure 3 point: Actors	passed	mean ours 0.3071 read 0.31 (tol 0.0124); SD ours 0.3445 read 0.34 (tol 0.0136); label
+Figure 3 point: Musicians, Singers and Composers	passed	mean ours 0.3750 read 0.38 (tol 0.0152); SD ours 0.2964 read 0.30 (tol 0.0120); label
+Figure 3 point: Library Clerks	passed	mean ours 0.4000 read 0.40 (tol 0.0160); SD ours 0.2966 read 0.30 (tol 0.0120); label
+Figure 3 point: Gallery, Museum and Library Technicians	passed	mean ours 0.4444 read 0.44 (tol 0.0176); SD ours 0.3046 read 0.30 (tol 0.0120); label
+Figure 3 point: Photographers	passed	mean ours 0.3500 read 0.35 (tol 0.0140); SD ours 0.2449 read 0.24 (tol 0.0096); label
+Figure 3 point: Film, Stage and Related Directors and Producers	passed	mean ours 0.2643 read 0.26 (tol 0.0104); SD ours 0.2174 read 0.22 (tol 0.0088); label
+Figure 3 point: Translators, Interpreters and Other Linguists	passed	mean ours 0.5917 read 0.59 (tol 0.0236); SD ours 0.2200 read 0.22 (tol 0.0088); label
+Figure 3 point: Creative and Performing Artists Not Elsewhere Classified	passed	mean ours 0.2000 read 0.20 (tol 0.0080); SD ours 0.2000 read 0.20 (tol 0.0080); label
+Figure 3 point: Broadcasting and Audio-visual Technicians	passed	mean ours 0.3643 read 0.36 (tol 0.0144); SD ours 0.1887 read 0.19 (tol 0.0076); label
+Figure 3 point: Journalists	passed	mean ours 0.5550 read 0.55 (tol 0.0220); SD ours 0.1921 read 0.19 (tol 0.0076); label
+Figure 3 point: Telecommunications Engineering Technicians	passed	mean ours 0.3500 read 0.35 (tol 0.0140); SD ours 0.1732 read 0.17 (tol 0.0068); label
+Figure 3 point: Graphic and Multimedia Designers	passed	mean ours 0.4200 read 0.42 (tol 0.0168); SD ours 0.1735 read 0.17 (tol 0.0068); label
+Figure 3 point: Advertising and Marketing Professionals	passed	mean ours 0.5056 read 0.51 (tol 0.0204); SD ours 0.1509 read 0.15 (tol 0.0060); label
+Figure 3 point: Announcers on Radio, Television and Other Media	passed	mean ours 0.5500 read 0.55 (tol 0.0220); SD ours 0.1414 read 0.14 (tol 0.0060); label
+Figure 3 point: Public Relations Professionals	passed	mean ours 0.3812 read 0.38 (tol 0.0152); SD ours 0.0961 read 0.10 (tol 0.0060); label
+Figure 3 point: Visual Artists	passed	mean ours 0.2375 read 0.24 (tol 0.0096); SD ours 0.0916 read 0.09 (tol 0.0060); label
+Figure 3 point: Dancers and Choreographers	passed	mean ours 0.1500 read 0.15 (tol 0.0060); SD ours 0.0837 read 0.08 (tol 0.0060); label
+Figure 3 point: Authors and Related Writers	passed	mean ours 0.6833 read 0.68 (tol 0.0272); SD ours 0.0753 read 0.08 (tol 0.0060); label
+Figure 3 point: Web and Multimedia Developers	passed	mean ours 0.3200 read 0.32 (tol 0.0128); SD ours 0.0447 read 0.04 (tol 0.0060); label
+MAIN: Figure 3 points matched (all 19 required)	passed	19 of 19
+named variant: population SD, points matched (label assignment)	info	4 of 19
+Table 1 code 3435 (not in Figure 3) in the file	info	no
+settings	info	score column score_2023; ddof 1; recode none; dropped tasks none
