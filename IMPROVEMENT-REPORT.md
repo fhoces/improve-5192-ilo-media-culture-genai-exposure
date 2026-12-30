@@ -52,3 +52,7 @@ Python 3.11 with pandas, numpy and openpyxl. From the folder `improved/`, with t
 
 ## 9. Files
 In `improved/`: `code/run_all.py` (the computation and checks), `test/figure3_reading.tsv` (our reading of Figure 3), `test/input_counts.tsv` (the row counts stated in the authors' data dictionary), `test/planted.py` (planted errors), `out/` (results, checks, choices, planted-error results), `log/frozen.txt` (the note frozen before the run, with dated additions after it), `inputs/SOURCES.tsv` (addresses, sizes and sha256 of the inputs), `README.md`. The run also writes `out/all_occupations.tsv`, which is not kept here because it repeats the posted values of all occupations.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
