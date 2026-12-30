@@ -5,8 +5,8 @@
 | Study | Generative AI and the media and culture industry |
 | Authors | Berg, Gmyrek, Licata and others, 2025 |
 | Version used | ILO Research Brief, 2025, https://doi.org/10.54394/fosl3256 |
-| Census score before | 4 of 7: one author posted the exposure scores by occupation that Figure 3 shows, but no code that makes them |
-| Census score after | 6 of 7 (proposed, set by the census project): Figure 3 reproduced from the authors' posted task scores, all 19 points matched; mark "the authors' posted task scores (2023 index); target read off a figure" |
+| Census score before | 3 of 6: one author posted the exposure scores by occupation that Figure 3 shows, but no code that makes them |
+| Census score after | 5 of 6 (proposed, set by the census project): Figure 3 reproduced from the authors' posted task scores, all 19 points matched; mark "the authors' posted task scores (2023 index); target read off a figure" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus, under the census project's improvement protocol |
 | Cost | 4.12 dollars at API list prices: 1.96 for the searches, the code and its checks and 2.16 for the second check and this repository |
